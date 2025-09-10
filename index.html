@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Story Maker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✨ AI Story Maker</h1>
+            <p>Transform your ideas into captivating stories</p>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message bot">
+                <div class="message-bubble">
+                    Welcome to AI Story Maker! 🎭 I'm here to help you create amazing stories. Choose a genre, give me a prompt, and I'll craft a unique tale for you. What story shall we create today?
+                </div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="genre-selector">
+                <label for="genre">Choose Story Genre:</label>
+                <select id="genre">
+                    <option value="fantasy">🧙‍♂️ Fantasy</option>
+                    <option value="scifi">🚀 Science Fiction</option>
+                    <option value="mystery">🔍 Mystery</option>
+                    <option value="romance">💕 Romance</option>
+                    <option value="adventure">🗺️ Adventure</option>
+                    <option value="horror">👻 Horror</option>
+                    <option value="comedy">😂 Comedy</option>
+                    <option value="drama">🎭 Drama</option>
+                    <option value="fairy-tale">🏰 Fairy Tale</option>
+                    <option value="superhero">🦸‍♂️ Superhero</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <label for="prompt">Your Story Prompt:</label>
+                    <textarea 
+                        id="prompt" 
+                        placeholder="e.g., A young wizard discovers a mysterious book in an abandoned library..."
+                        rows="3"
+                    ></textarea>
+                </div>
+                <button class="send-btn" onclick="generateStory()">
+                    Create Story
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
